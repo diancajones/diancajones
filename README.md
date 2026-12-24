@@ -60,7 +60,7 @@ I bring together investigative thinking, technical security knowledge, analytica
 - Analytics and reporting: Microsoft Excel, Power BI, Python
 - Service management: ServiceNow
 - Identity and data security: Active Directory, Microsoft Purview
-- Federal program systems: Grants Portal, Grants Manager, IMMEI
+- Federal program systems: Grants Portal, Grants Manager
 
 ## Core competencies
 
