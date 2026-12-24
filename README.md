@@ -49,7 +49,7 @@ I bring together investigative thinking, technical security knowledge, analytica
 - Security monitoring and endpoint security: Splunk, Microsoft Sentinel, CrowdStrike, Microsoft Defender
 - Network analysis: Wireshark
 - Identity and data security: Active Directory, Microsoft Purview
-- Service and remediation management: ServiceNow
+- Service and remediation management: ServiceNow, ServiceDesk Simulator
 - Analytics and scripting: MySQL, Python, Microsoft Excel
 
 ## Core competencies
