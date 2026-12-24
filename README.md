@@ -52,6 +52,16 @@ I bring together investigative thinking, technical security knowledge, analytica
 - Service and remediation management: ServiceNow, ServiceDesk Simulator
 - Analytics and scripting: MySQL, Python, Microsoft Excel
 
+### DHS/FEMA | Project management and technical experience
+
+**Confirmed professional systems and technologies:**
+
+- Project delivery and collaboration: Microsoft Project, SharePoint, Microsoft Teams
+- Analytics and reporting: Microsoft Excel, Power BI, Python
+- Service management: ServiceNow
+- Identity and data security: Active Directory, Microsoft Purview
+- Federal program systems: Grants Portal, Grants Manager, IMMEI
+
 ## Core competencies
 
 | Cybersecurity & technology | Fraud & risk | Project delivery |
@@ -114,7 +124,7 @@ The following projects are planned or in development. Repository links, demonstr
 | [Vulnerability Management](https://github.com/diancajones/Vulnerability-Management-) | [Interactive dashboard](https://diancajones.github.io/Vulnerability-Management-/), synthetic assessment, prioritized findings and remediation case register |
 | [Enterprise Risk Management](https://github.com/diancajones/Enterprise-Risk-Management-) | [Interactive dashboard](https://diancajones.github.io/Enterprise-Risk-Management-/), risk register, control assessment and mitigation plan |
 | [Security Operations & Incident Response](https://github.com/diancajones/Security-Incident-Response) | [Interactive dashboard](https://diancajones.github.io/Security-Incident-Response/), simulated alert triage, incident register and response reporting |
-| IT & Cybersecurity Project Management | Project charter, schedule, RAID log, status dashboard |
+| [IT & Cybersecurity Project Management](https://github.com/diancajones/Cybersecurity-Project-Management-) | Project charter, schedule, RAID log, status dashboard |
 
 All demonstrations will use synthetic, public or authorized lab data. No confidential employer, customer or government information will be included.
 
