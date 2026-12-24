@@ -113,20 +113,26 @@ Independent Jamko-aligned simulation featuring 25 fictional security incident re
 
 **[Explore the dashboard](https://diancajones.github.io/Security-Incident-Response/)** · [Project repository](https://github.com/diancajones/Security-Incident-Response) · [Executive summary](https://github.com/diancajones/Security-Incident-Response/blob/main/docs/executive-summary.md)
 
-## Portfolio roadmap
+### Enterprise Cybersecurity Remediation & Modernization
 
-The following projects are planned or in development. Repository links, demonstrations and results will be added as each project is completed.
+Independent DHS/FEMA-aligned project management simulation featuring a $500,000 fictional baseline, 26-week schedule, 25 tasks, earned value analysis and executive status reporting.
 
-| Project | Planned deliverables |
+**[Explore the dashboard](https://diancajones.github.io/Cybersecurity-Project-Management-/)** · [Project repository](https://github.com/diancajones/Cybersecurity-Project-Management-) · [Executive summary](https://github.com/diancajones/Cybersecurity-Project-Management-/blob/main/docs/executive-summary.md)
+
+## Portfolio index
+
+All six independent portfolio projects have published documentation and dashboards. Remaining narration and live MySQL verification for the first three projects are pending.
+
+| Project | Published deliverables |
 | --- | --- |
 | [Fraud Detection & Analytics](https://github.com/diancajones/Fraud-Detection-Analytics-) | [Interactive dashboard](https://diancajones.github.io/Fraud-Detection-Analytics-/), MySQL analysis, investigation and risk reporting |
 | [Financial Fraud Investigation](https://github.com/diancajones/Financial-Fraud-Investigations-) | [Interactive dashboard](https://diancajones.github.io/Financial-Fraud-Investigations-/), simulated loan investigations, underwriting risk assessment and case reporting |
 | [Vulnerability Management](https://github.com/diancajones/Vulnerability-Management-) | [Interactive dashboard](https://diancajones.github.io/Vulnerability-Management-/), synthetic assessment, prioritized findings and remediation case register |
 | [Enterprise Risk Management](https://github.com/diancajones/Enterprise-Risk-Management-) | [Interactive dashboard](https://diancajones.github.io/Enterprise-Risk-Management-/), risk register, control assessment and mitigation plan |
 | [Security Operations & Incident Response](https://github.com/diancajones/Security-Incident-Response) | [Interactive dashboard](https://diancajones.github.io/Security-Incident-Response/), simulated alert triage, incident register and response reporting |
-| [IT & Cybersecurity Project Management](https://github.com/diancajones/Cybersecurity-Project-Management-) | Project charter, schedule, RAID log, status dashboard |
+| [IT & Cybersecurity Project Management](https://github.com/diancajones/Cybersecurity-Project-Management-) | [Interactive dashboard](https://diancajones.github.io/Cybersecurity-Project-Management-/), task and risk register, earned value analysis and executive status summary |
 
-All demonstrations will use synthetic, public or authorized lab data. No confidential employer, customer or government information will be included.
+All projects use fictional or synthetic data. No confidential employer, customer or government information will be included.
 
 ## Education & certifications
 
