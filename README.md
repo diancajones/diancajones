@@ -59,13 +59,19 @@ I bring together investigative thinking, technical security knowledge, analytica
 - **Python:** Professional experience at Jamko and DHS/FEMA
 - **Automation:** Power Automate (developing skills)
 
-## Featured project
+## Featured projects
 
 ### Fraud Detection, Investigation & Risk Intelligence
 
 Independent banking simulation featuring 50,000 synthetic transactions, MySQL fraud analytics, risk scoring, investigation documentation and interactive reporting.
 
 **[Explore the live dashboard](https://diancajones.github.io/Fraud-Detection-Analytics-/)** · **[Watch narrated demonstration](https://github.com/diancajones/Fraud-Detection-Analytics-/blob/main/Dianca_Jones_Fraud_Portfolio_Revised.mp4)** · [Project repository](https://github.com/diancajones/Fraud-Detection-Analytics-)
+
+### Loan Fraud Investigation & Underwriting Risk
+
+Independent LendingPoint-aligned simulation with a planned 10,000-application dataset, five illustrative investigations, underwriting risk assessment and executive recommendations.
+
+**[Explore the live dashboard](https://diancajones.github.io/Financial-Fraud-Investigations-/)** · [Project repository](https://github.com/diancajones/Financial-Fraud-Investigations-) · [Executive findings](https://github.com/diancajones/Financial-Fraud-Investigations-/blob/main/docs/executive-findings.md)
 
 ## Portfolio roadmap
 
@@ -74,7 +80,7 @@ The following projects are planned or in development. Repository links, demonstr
 | Project | Planned deliverables |
 | --- | --- |
 | [Fraud Detection & Analytics](https://github.com/diancajones/Fraud-Detection-Analytics-) | [Interactive dashboard](https://diancajones.github.io/Fraud-Detection-Analytics-/), MySQL analysis, investigation and risk reporting |
-| [Financial Fraud Investigation](https://github.com/diancajones/Financial-Fraud-Investigations-) | Simulated loan application investigations, underwriting risk assessment and case reporting |
+| [Financial Fraud Investigation](https://github.com/diancajones/Financial-Fraud-Investigations-) | [Interactive dashboard](https://diancajones.github.io/Financial-Fraud-Investigations-/), simulated loan investigations, underwriting risk assessment and case reporting |
 | Vulnerability Management | Lab-based assessment, prioritized findings, remediation tracker |
 | Enterprise Risk Management | Risk register, control assessment, mitigation plan |
 | Security Operations & Incident Response | Simulated alert triage, incident timeline, response report |
