@@ -85,6 +85,12 @@ Independent LendingPoint-aligned simulation with a planned 10,000-application da
 
 **[Explore the live dashboard](https://diancajones.github.io/Financial-Fraud-Investigations-/)** · [Project repository](https://github.com/diancajones/Financial-Fraud-Investigations-) · [Executive findings](https://github.com/diancajones/Financial-Fraud-Investigations-/blob/main/docs/executive-findings.md)
 
+### Enterprise Vulnerability Management & Remediation
+
+Independent Jamko-aligned simulation designed around 500 assets and 2,500 findings, risk prioritization, five illustrative remediation cases and SLA reporting.
+
+**[Explore the live dashboard](https://diancajones.github.io/Vulnerability-Management-/)** · [Project repository](https://github.com/diancajones/Vulnerability-Management-) · [Executive summary](https://github.com/diancajones/Vulnerability-Management-/blob/main/docs/executive-summary.md)
+
 ## Portfolio roadmap
 
 The following projects are planned or in development. Repository links, demonstrations and results will be added as each project is completed.
@@ -93,7 +99,7 @@ The following projects are planned or in development. Repository links, demonstr
 | --- | --- |
 | [Fraud Detection & Analytics](https://github.com/diancajones/Fraud-Detection-Analytics-) | [Interactive dashboard](https://diancajones.github.io/Fraud-Detection-Analytics-/), MySQL analysis, investigation and risk reporting |
 | [Financial Fraud Investigation](https://github.com/diancajones/Financial-Fraud-Investigations-) | [Interactive dashboard](https://diancajones.github.io/Financial-Fraud-Investigations-/), simulated loan investigations, underwriting risk assessment and case reporting |
-| [Vulnerability Management](https://github.com/diancajones/Vulnerability-Management-) | Lab-based assessment, prioritized findings, remediation tracker |
+| [Vulnerability Management](https://github.com/diancajones/Vulnerability-Management-) | [Interactive dashboard](https://diancajones.github.io/Vulnerability-Management-/), synthetic assessment, prioritized findings and remediation case register |
 | Enterprise Risk Management | Risk register, control assessment, mitigation plan |
 | [Security Operations & Incident Response](https://github.com/diancajones/Security-Incident-Response) | Simulated alert triage, incident timeline, response report |
 | IT & Cybersecurity Project Management | Project charter, schedule, RAID log, status dashboard |
