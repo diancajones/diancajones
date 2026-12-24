@@ -91,6 +91,12 @@ Independent Jamko-aligned simulation designed around 500 assets and 2,500 findin
 
 **[Explore the live dashboard](https://diancajones.github.io/Vulnerability-Management-/)** · [Project repository](https://github.com/diancajones/Vulnerability-Management-) · [Executive summary](https://github.com/diancajones/Vulnerability-Management-/blob/main/docs/executive-summary.md)
 
+### Enterprise Risk Management & Internal Controls
+
+Independent Bank of America-aligned simulation featuring 25 illustrative financial, operational, cybersecurity, compliance and internal control risks, with inherent and residual scoring, mitigation ownership and executive reporting.
+
+**[Explore the dashboard](https://diancajones.github.io/Enterprise-Risk-Management-/)** · [Project repository](https://github.com/diancajones/Enterprise-Risk-Management-) · [Executive summary](https://github.com/diancajones/Enterprise-Risk-Management-/blob/main/docs/executive-summary.md)
+
 ## Portfolio roadmap
 
 The following projects are planned or in development. Repository links, demonstrations and results will be added as each project is completed.
@@ -100,7 +106,7 @@ The following projects are planned or in development. Repository links, demonstr
 | [Fraud Detection & Analytics](https://github.com/diancajones/Fraud-Detection-Analytics-) | [Interactive dashboard](https://diancajones.github.io/Fraud-Detection-Analytics-/), MySQL analysis, investigation and risk reporting |
 | [Financial Fraud Investigation](https://github.com/diancajones/Financial-Fraud-Investigations-) | [Interactive dashboard](https://diancajones.github.io/Financial-Fraud-Investigations-/), simulated loan investigations, underwriting risk assessment and case reporting |
 | [Vulnerability Management](https://github.com/diancajones/Vulnerability-Management-) | [Interactive dashboard](https://diancajones.github.io/Vulnerability-Management-/), synthetic assessment, prioritized findings and remediation case register |
-| Enterprise Risk Management | Risk register, control assessment, mitigation plan |
+| [Enterprise Risk Management](https://github.com/diancajones/Enterprise-Risk-Management-) | [Interactive dashboard](https://diancajones.github.io/Enterprise-Risk-Management-/), risk register, control assessment and mitigation plan |
 | [Security Operations & Incident Response](https://github.com/diancajones/Security-Incident-Response) | Simulated alert triage, incident timeline, response report |
 | IT & Cybersecurity Project Management | Project charter, schedule, RAID log, status dashboard |
 
