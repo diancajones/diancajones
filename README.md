@@ -13,6 +13,19 @@ I am a multidisciplinary professional with a background in project management, c
 
 I bring together investigative thinking, technical security knowledge, analytical skills and project leadership to identify risks, strengthen controls and support effective remediation. My financial services experience includes fraud analysis involving ACH payments, wire transfers and commercial banking accounts.
 
+## Professional experience
+
+### Bank of America | Sr. Fraud & Detection Analyst
+**November 2012 – June 2016**
+
+- Conducted in-depth reviews of fraud reports and individual financial transactions to uncover complex fraudulent activities.
+- Investigated suspicious ACH payments, wire transfers and commercial banking account activity.
+- Applied advanced analytical techniques to identify transaction patterns, anomalies and indicators of sophisticated fraud schemes.
+- Maintained accurate and comprehensive investigation records and documented findings.
+- Developed and implemented a reporting framework to communicate fraud findings to leadership.
+- Developed and maintained risk registers to monitor key risks and control effectiveness.
+- Prepared detailed reports on fraud trends, risk assessments and compliance initiatives.
+
 ## Core competencies
 
 | Cybersecurity & technology | Fraud & risk | Project delivery |
