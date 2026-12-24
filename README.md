@@ -1,16 +1,62 @@
-## Hi there 👋
+# Hi, I'm Dianca Jones 👋🏾
 
-<!--
-**diancajones/diancajones** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+**IT Project Management | Cybersecurity | Fraud Detection & Investigation | Risk Management**
 
-Here are some ideas to get you started:
+![Security+](https://img.shields.io/badge/CompTIA-Security%2B-1749A6)
+![CySA+](https://img.shields.io/badge/CompTIA-CySA%2B-1749A6)
+![Network+](https://img.shields.io/badge/CompTIA-Network%2B-1749A6)
+![Project+](https://img.shields.io/badge/CompTIA-Project%2B-1749A6)
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+## About me
+
+I am a multidisciplinary professional with a background in project management, cybersecurity, financial fraud investigations, risk management and process improvement across federal government and financial services environments.
+
+I bring together investigative thinking, technical security knowledge, analytical skills and project leadership to identify risks, strengthen controls and support effective remediation. My financial services experience includes fraud analysis involving ACH payments, wire transfers and commercial banking accounts.
+
+## Core competencies
+
+| Cybersecurity & technology | Fraud & risk | Project delivery |
+| --- | --- | --- |
+| Vulnerability management | Fraud detection and prevention | IT project management |
+| Threat analysis and monitoring | Financial fraud investigations | Stakeholder coordination |
+| Incident response | Transaction risk analysis | Remediation tracking |
+| Security assessments | Internal controls and compliance | Process improvement |
+| Security reporting | Risk assessment and mitigation | Project reporting |
+
+## Technical toolkit
+
+- **Security:** Splunk, Wireshark, Nessus, Nmap, Wiz
+- **Project and service management:** ServiceNow, Jira, Confluence, Microsoft Project, SharePoint
+- **Analytics:** SQL, Power BI, Excel
+- **Enterprise tools:** Active Directory, Microsoft Purview, Salesforce, Zendesk
+- **Developing portfolio skills:** Python and Power Automate
+
+## Portfolio roadmap
+
+The following projects are planned or in development. Repository links, demonstrations and results will be added as each project is completed.
+
+| Project | Planned deliverables |
+| --- | --- |
+| Fraud Detection & Analytics | Synthetic transaction dataset, detection rules, SQL analysis, dashboard |
+| Financial Fraud Investigation | Simulated ACH and wire fraud case, evidence log, investigation report |
+| Vulnerability Management | Lab-based assessment, prioritized findings, remediation tracker |
+| Enterprise Risk Management | Risk register, control assessment, mitigation plan |
+| Security Operations & Incident Response | Simulated alert triage, incident timeline, response report |
+| IT & Cybersecurity Project Management | Project charter, schedule, RAID log, status dashboard |
+
+All demonstrations will use synthetic, public or authorized lab data. No confidential employer, customer or government information will be included.
+
+## Education & certifications
+
+- Bachelor of Arts — Criminal Justice
+- University of Miami — Cybersecurity Bootcamp
+- CompTIA Security+
+- CompTIA CySA+
+- CompTIA Network+
+- CompTIA Project+
+
+## Professional interests
+
+Cybersecurity • Technology Risk • Fraud Investigation • Financial Crime • Governance, Risk & Compliance • Vulnerability Remediation • IT Project Management
+
+Based in Tampa, Florida.
