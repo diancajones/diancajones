@@ -40,9 +40,18 @@ I bring together investigative thinking, technical security knowledge, analytica
 
 - **Security:** Splunk, Wireshark, Nessus, Nmap, Wiz
 - **Project and service management:** ServiceNow, Jira, Confluence, Microsoft Project, SharePoint
-- **Analytics:** SQL, Power BI, Excel
+- **Analytics:** MySQL, Power BI, Excel
 - **Enterprise tools:** Active Directory, Microsoft Purview, Salesforce, Zendesk
-- **Developing portfolio skills:** Python and Power Automate
+- **Python:** Professional experience at Jamko and DHS/FEMA
+- **Automation:** Power Automate (developing skills)
+
+## Featured project
+
+### Fraud Detection, Investigation & Risk Intelligence
+
+Independent banking simulation featuring 50,000 synthetic transactions, MySQL fraud analytics, risk scoring, investigation documentation and interactive reporting.
+
+**[Explore the live dashboard](https://diancajones.github.io/Fraud-Detection-Analytics-/)** · [Project repository](https://github.com/diancajones/Fraud-Detection-Analytics-)
 
 ## Portfolio roadmap
 
@@ -50,7 +59,7 @@ The following projects are planned or in development. Repository links, demonstr
 
 | Project | Planned deliverables |
 | --- | --- |
-| Fraud Detection & Analytics | Synthetic transaction dataset, detection rules, SQL analysis, dashboard |
+| [Fraud Detection & Analytics](https://github.com/diancajones/Fraud-Detection-Analytics-) | [Interactive dashboard](https://diancajones.github.io/Fraud-Detection-Analytics-/), MySQL analysis, investigation and risk reporting |
 | Financial Fraud Investigation | Simulated ACH and wire fraud case, evidence log, investigation report |
 | Vulnerability Management | Lab-based assessment, prioritized findings, remediation tracker |
 | Enterprise Risk Management | Risk register, control assessment, mitigation plan |
