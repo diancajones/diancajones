@@ -26,6 +26,8 @@ I bring together investigative thinking, technical security knowledge, analytica
 - Developed and maintained risk registers to monitor key risks and control effectiveness.
 - Prepared detailed reports on fraud trends, risk assessments and compliance initiatives.
 
+**Bank of America fraud and analytics tools:** NICE, LexisNexis, ChexSystems, FICO Falcon, MySQL and Microsoft Excel.
+
 ## Core competencies
 
 | Cybersecurity & technology | Fraud & risk | Project delivery |
