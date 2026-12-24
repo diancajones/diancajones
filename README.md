@@ -40,6 +40,18 @@ I bring together investigative thinking, technical security knowledge, analytica
 
 **LendingPoint fraud, underwriting and analytics tools:** MySQL, TransUnion, Experian, Salesforce, LexisNexis, Equifax, Microsoft Excel and IDology.
 
+### Jamko | Cybersecurity experience
+
+**Confirmed professional systems and technologies:**
+
+- Vulnerability assessment: Nessus, OpenVAS, Nmap
+- Web application security and security testing: Burp Suite, Metasploit, Kali Linux
+- Security monitoring and endpoint security: Splunk, Microsoft Sentinel, CrowdStrike, Microsoft Defender
+- Network analysis: Wireshark
+- Identity and data security: Active Directory, Microsoft Purview
+- Service and remediation management: ServiceNow
+- Analytics and scripting: MySQL, Python, Microsoft Excel
+
 ## Core competencies
 
 | Cybersecurity & technology | Fraud & risk | Project delivery |
@@ -81,9 +93,9 @@ The following projects are planned or in development. Repository links, demonstr
 | --- | --- |
 | [Fraud Detection & Analytics](https://github.com/diancajones/Fraud-Detection-Analytics-) | [Interactive dashboard](https://diancajones.github.io/Fraud-Detection-Analytics-/), MySQL analysis, investigation and risk reporting |
 | [Financial Fraud Investigation](https://github.com/diancajones/Financial-Fraud-Investigations-) | [Interactive dashboard](https://diancajones.github.io/Financial-Fraud-Investigations-/), simulated loan investigations, underwriting risk assessment and case reporting |
-| Vulnerability Management | Lab-based assessment, prioritized findings, remediation tracker |
+| [Vulnerability Management](https://github.com/diancajones/Vulnerability-Management-) | Lab-based assessment, prioritized findings, remediation tracker |
 | Enterprise Risk Management | Risk register, control assessment, mitigation plan |
-| Security Operations & Incident Response | Simulated alert triage, incident timeline, response report |
+| [Security Operations & Incident Response](https://github.com/diancajones/Security-Incident-Response) | Simulated alert triage, incident timeline, response report |
 | IT & Cybersecurity Project Management | Project charter, schedule, RAID log, status dashboard |
 
 All demonstrations will use synthetic, public or authorized lab data. No confidential employer, customer or government information will be included.
