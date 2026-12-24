@@ -28,6 +28,18 @@ I bring together investigative thinking, technical security knowledge, analytica
 
 **Bank of America fraud and analytics tools:** NICE, LexisNexis, ChexSystems, FICO Falcon, MySQL and Microsoft Excel.
 
+### LendingPoint | Sr. Fraud & Underwriting Specialist
+**June 2016 – August 2018**
+
+- Investigated suspicious financial transactions and documented findings and outcomes.
+- Analyzed transaction, customer behavior and account activity data to identify anomalies and potential fraud.
+- Applied statistical analysis to identify suspicious patterns and discrepancies.
+- Evaluated transaction and customer account risk and recommended measures to mitigate potential losses.
+- Followed fraud prevention procedures and applicable federal and state compliance guidelines.
+- Collaborated across departments to assess organizational risk and develop risk management strategies.
+
+**LendingPoint fraud, underwriting and analytics tools:** MySQL, TransUnion, Experian, Salesforce, LexisNexis, Equifax, Microsoft Excel and IDology.
+
 ## Core competencies
 
 | Cybersecurity & technology | Fraud & risk | Project delivery |
@@ -62,7 +74,7 @@ The following projects are planned or in development. Repository links, demonstr
 | Project | Planned deliverables |
 | --- | --- |
 | [Fraud Detection & Analytics](https://github.com/diancajones/Fraud-Detection-Analytics-) | [Interactive dashboard](https://diancajones.github.io/Fraud-Detection-Analytics-/), MySQL analysis, investigation and risk reporting |
-| Financial Fraud Investigation | Simulated ACH and wire fraud case, evidence log, investigation report |
+| [Financial Fraud Investigation](https://github.com/diancajones/Financial-Fraud-Investigations-) | Simulated loan application investigations, underwriting risk assessment and case reporting |
 | Vulnerability Management | Lab-based assessment, prioritized findings, remediation tracker |
 | Enterprise Risk Management | Risk register, control assessment, mitigation plan |
 | Security Operations & Incident Response | Simulated alert triage, incident timeline, response report |
