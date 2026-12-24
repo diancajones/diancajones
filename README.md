@@ -97,6 +97,12 @@ Independent Bank of America-aligned simulation featuring 25 illustrative financi
 
 **[Explore the dashboard](https://diancajones.github.io/Enterprise-Risk-Management-/)** · [Project repository](https://github.com/diancajones/Enterprise-Risk-Management-) · [Executive summary](https://github.com/diancajones/Enterprise-Risk-Management-/blob/main/docs/executive-summary.md)
 
+### Security Operations & Incident Response
+
+Independent Jamko-aligned simulation featuring 25 fictional security incident records, alert triage, response timelines, closure metrics and executive recommendations.
+
+**[Explore the dashboard](https://diancajones.github.io/Security-Incident-Response/)** · [Project repository](https://github.com/diancajones/Security-Incident-Response) · [Executive summary](https://github.com/diancajones/Security-Incident-Response/blob/main/docs/executive-summary.md)
+
 ## Portfolio roadmap
 
 The following projects are planned or in development. Repository links, demonstrations and results will be added as each project is completed.
@@ -107,7 +113,7 @@ The following projects are planned or in development. Repository links, demonstr
 | [Financial Fraud Investigation](https://github.com/diancajones/Financial-Fraud-Investigations-) | [Interactive dashboard](https://diancajones.github.io/Financial-Fraud-Investigations-/), simulated loan investigations, underwriting risk assessment and case reporting |
 | [Vulnerability Management](https://github.com/diancajones/Vulnerability-Management-) | [Interactive dashboard](https://diancajones.github.io/Vulnerability-Management-/), synthetic assessment, prioritized findings and remediation case register |
 | [Enterprise Risk Management](https://github.com/diancajones/Enterprise-Risk-Management-) | [Interactive dashboard](https://diancajones.github.io/Enterprise-Risk-Management-/), risk register, control assessment and mitigation plan |
-| [Security Operations & Incident Response](https://github.com/diancajones/Security-Incident-Response) | Simulated alert triage, incident timeline, response report |
+| [Security Operations & Incident Response](https://github.com/diancajones/Security-Incident-Response) | [Interactive dashboard](https://diancajones.github.io/Security-Incident-Response/), simulated alert triage, incident register and response reporting |
 | IT & Cybersecurity Project Management | Project charter, schedule, RAID log, status dashboard |
 
 All demonstrations will use synthetic, public or authorized lab data. No confidential employer, customer or government information will be included.
