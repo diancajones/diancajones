@@ -53,7 +53,7 @@ I bring together investigative thinking, technical security knowledge, analytica
 
 Independent banking simulation featuring 50,000 synthetic transactions, MySQL fraud analytics, risk scoring, investigation documentation and interactive reporting.
 
-**[Explore the live dashboard](https://diancajones.github.io/Fraud-Detection-Analytics-/)** · [Project repository](https://github.com/diancajones/Fraud-Detection-Analytics-)
+**[Explore the live dashboard](https://diancajones.github.io/Fraud-Detection-Analytics-/)** · **[Watch narrated demonstration](https://github.com/diancajones/Fraud-Detection-Analytics-/blob/main/Dianca_Jones_Fraud_Portfolio_Revised.mp4)** · [Project repository](https://github.com/diancajones/Fraud-Detection-Analytics-)
 
 ## Portfolio roadmap
 
